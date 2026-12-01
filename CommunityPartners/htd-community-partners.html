@@ -1,8 +1,7 @@
-<!-- Filename: htd-community-partners.html | Designed by Kyle McColgan | Updated: 23 November 2026 -->
+<!-- Filename: htd-community-partners.html | Designed by Kyle McColgan | Updated: 30 November 2026 -->
 <section class="partners-section" aria-labelledby="partners-title">
   <div class="partners-shell">
     <header class="partners-header">
-      <p class="partners-eyebrow">Community support</p>
       <h2 class="partners-title" id="partners-title">Our Community Partners</h2>
       <p class="partners-intro">
         We are grateful for the organizations and businesses who stand beside us
@@ -447,7 +446,6 @@
         />
       </a>
     </div>
-    <p class="partners-note">Together, we go farther.</p>
   </div>
 </section>
 
@@ -462,7 +460,7 @@
     --partners-line: #e8ece5;
 
     width: 100%;
-    padding: clamp(64px, 7vw, 100px) 24px;
+    padding: clamp(56px, 6vw, 88px) 24px;
     background: var(--partners-background);
     box-sizing: border-box;
   }
@@ -477,60 +475,28 @@
   }
   .partners-header {
     width: min(100%, 660px);
-    margin: 0 auto clamp(36px, 4vw, 48px);
+    margin: 0 auto clamp(32px, 4vw, 44px);
     text-align: center;
   }
-  .partners-eyebrow {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin: 0 0 16px;
-    color: var(--partners-green);
-
-    font-size: 0.7rem;
-    font-weight: 750;
-    line-height: 1.5;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-  }
-  .partners-eyebrow::before,
-  .partners-eyebrow::after {
-    content: "";
-    width: 20px;
-    height: 1px;
-    background: currentColor;
-  }
-
   /* Title Styles. */
   .partners-title {
     margin: 0;
     color: var(--partners-ink);
 
-    font-size: clamp(2.2rem, 4vw, 3.5rem);
-    font-weight: 750;
-    line-height: 1.08;
-    letter-spacing: -0.045em;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
     text-wrap: balance;
   }
-  .partners-title::after {
-    content: "";
-    display: block;
-    width: 32px;
-    height: 3px;
-    margin: 20px auto 0;
-    border-radius: 99px;
-    background: var(--partners-green);
-  }
-
   /* Intro Text Styles. */
   .partners-intro {
-    width: min(100%, 540px);
-    margin: 20px auto 0;
+    width: min(100%, 560px);
+    margin: 16px auto 0;
     color: var(--partners-muted);
 
-    font-size: clamp(0.94rem, 1.2vw, 1.04rem);
-    line-height: 1.8;
+    font-size: clamp(0.94rem, 1.2vw, 1.02rem);
+    line-height: 1.75;
     text-wrap: pretty;
   }
 
@@ -538,15 +504,13 @@
   .partners-gallery {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 1px;
-
     overflow: hidden;
     border: 1px solid var(--partners-line);
-    border-radius: 16px;
-    background: var(--partners-line);
+    border-radius: 14px;
+    background: var(--partners-surface);
     box-shadow:
-      0 2px 4px rgb(34 42 34 / 2%),
-      0 16px 40px rgb(34 42 34 / 4%);
+      0 2px 5px rgb(34 42 34 / 3%),
+      0 12px 32px rgb(34 42 34 / 4%);
   }
 
   /* Individual Partner Card Styles. */
@@ -556,9 +520,10 @@
     justify-content: center;
 
     min-width: 0;
-    min-height: 124px;
-    padding: 24px;
+    min-height: 120px;
+    padding: 22px;
     background: var(--partners-surface);
+    box-shadow: inset -1px -1px 0 var(--partners-line);
     text-decoration: none;
 
     transition: background-color 180ms ease;
@@ -568,25 +533,25 @@
     display: block;
     width: 100%;
     max-width: 164px;
-    height: 60px;
+    height: 58px;
     object-fit: contain;
 
     filter: grayscale(1);
-    opacity: 0.72;
+    opacity: 0.84;
     transition:
-      filter 200ms ease,
-      opacity 200ms ease,
-      transform 200ms ease;
+      filter 180ms ease,
+      opacity 180ms ease,
+      transform 180ms ease;
   }
   .partners-gallery .partner:hover,
   .partners-gallery .partner:focus-visible {
-    background: #fbfcf9;
+    background: #fafcf9;
   }
   .partners-gallery .partner:hover img,
   .partners-gallery .partner:focus-visible img {
     filter: grayscale(0);
     opacity: 1;
-    transform: scale(1.04);
+    transform: scale(1.045);
   }
   .partners-gallery .partner:focus-visible {
     position: relative;
@@ -594,75 +559,47 @@
     outline: 2px solid var(--partners-green);
     outline-offset: -4px;
   }
-  .partners-note {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin: 24px 0 0;
-    color: var(--partners-muted);
-    font-size: 0.66rem;
-    font-weight: 700;
-    line-height: 1.6;
-    letter-spacing: 0.14em;
-    text-align: center;
-    text-transform: uppercase;
-  }
-  .partners-note::before,
-  .partners-note::after {
-    /* Tiny divider. */
-    content: "";
-    flex: 0 0 22px;
-    height: 1px;
-    background: #cbd2c7;
-  }
-
   /* Media Query Styles. */
   @media (max-width: 900px) {
     .partners-gallery {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
     .partners-gallery .partner {
-      min-height: 116px;
+      min-height: 112px;
       padding: 20px 16px;
     }
   }
-  @media (max-width: 640px) {
+  @media (max-width: 680px) {
+    .partners-gallery {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 480px) {
     .partners-section {
-      padding: 56px 16px;
+      padding: 52px 16px;
     }
     .partners-header {
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
     .partners-title {
-      font-size: clamp(2rem, 7.5vw, 2.7rem);
-      letter-spacing: -0.04em;
+      font-size: clamp(1.85rem, 7vw, 2.4rem);
+      letter-spacing: -0.035em;
     }
     .partners-intro {
-      margin-top: 18px;
-      line-height: 1.75;
+      margin-top: 14px;
+      line-height: 1.7;
     }
     .partners-gallery {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       border-radius: 12px;
     }
     .partners-gallery .partner {
-      min-height: 104px;
+      min-height: 100px;
       padding: 16px 12px;
     }
     .partners-gallery .partner img {
       max-width: 140px;
-      height: 52px;
-    }
-    .partners-note {
-      gap: 9px;
-      margin-top: 20px;
-      font-size: 0.62rem;
-      letter-spacing: 0.1em;
-    }
-    .partners-note::before,
-    .partners-note::after {
-      flex-basis: 18px;
+      height: 50px;
     }
   }
   @media (max-width: 360px) {
@@ -670,19 +607,13 @@
       padding-inline: 12px;
     }
     .partners-gallery .partner {
-      min-height: 92px;
+      min-height: 90px;
       padding: 12px 8px;
     }
     .partners-gallery .partner img {
-      height: 46px;
-    }
-    .partners-note {
-      gap: 7px;
-      font-size: 0.58rem;
-      letter-spacing: 0.08em;
+      height: 44px;
     }
   }
-
   @media (prefers-reduced-motion: reduce) {
     .partners-gallery .partner,
     .partners-gallery .partner img {
