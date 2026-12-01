@@ -1,4 +1,4 @@
-<!-- Filename: htd-merch-section.html | Designed by Kyle McColgan | Updated: 23 November 2026 -->
+<!-- Filename: htd-merch-section.html | Designed by Kyle McColgan | Updated: 30 November 2026 -->
 <section class="merch-section" aria-labelledby="merch-title">
   <div class="merch-container">
     <div class="merch-copy">
@@ -77,8 +77,7 @@
 
     position: relative;
     isolation: isolate;
-    padding: 2.5rem clamp(1.25rem, 4vw, 3rem);
-    min-height: 0;
+    padding: 2.25rem clamp(1.25rem, 4vw, 3rem);
     background: #f6f6f6;
     color: var(--merch-ink);
     font-family: inherit;
@@ -90,12 +89,12 @@
   }
   .merch-container {
     display: grid;
-    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
     align-items: center;
-    gap: clamp(2rem, 4vw, 3.75rem);
+    gap: clamp(2rem, 4vw, 4rem);
 
     width: 100%;
-    max-width: 1160px;
+    max-width: 1200px;
     margin-inline: auto;
   }
   .merch-copy {
@@ -131,7 +130,7 @@
     color: var(--merch-ink);
     font-size: clamp(3rem, 4.1vw, 3.9rem);
     font-weight: 800;
-    line-height: 0.95;
+    line-height: 0.96;
     letter-spacing: -0.065em;
     text-wrap: balance;
   }
@@ -151,7 +150,7 @@
     gap: 0.75rem;
 
     min-height: 3.15rem;
-    padding: 0.85rem 1.15rem;
+    padding: 0.85rem 1.2rem;
 
     border-radius: 0.55rem;
     border: 1px solid var(--merch-green);
@@ -186,13 +185,13 @@
     width: 100%;
     max-width: 27rem;
     margin-top: 0.05rem;
-    padding-top: 0.7rem;
+    padding-top: 0.75rem;
     border-top: 1px solid var(--merch-line);
   }
   .merch-impact strong {
     flex: 0 0 auto;
     color: var(--merch-green-dark);
-    font-size: 1.45rem;
+    font-size: 1.5rem;
     font-weight: 850;
     line-height: 1;
     letter-spacing: -0.055em;
@@ -209,16 +208,16 @@
     position: relative;
     isolation: isolate;
     display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.7fr) minmax(0, 0.55fr);
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.8fr) minmax(0, 0.55fr);
     align-items: end;
-    gap: clamp(0.25rem, 0.8vw, 0.75rem);
+    gap: clamp(0.35rem, 0.8vw, 0.85rem);
     width: 100%;
     min-width: 0;
-    min-height: 285px;
+    min-height: 325px;
     padding: 0.25rem 0 0.65rem;
   }
   .merch-display::before {
-    /* Merch Quiet Atmospheric Background Styles. */
+    /* Merch Soft Product Backdrop Styles. */
     content: "";
     position: absolute;
     z-index: -1;
@@ -227,26 +226,11 @@
     pointer-events: none;
     background: radial-gradient(
       ellipse at center,
-      rgba(255, 255, 255, 0.85) 0%,
-      rgba(255, 255, 255, 0.5) 42%,
+      rgba(255, 255, 255, 0.88) 0%,
+      rgba(255, 255, 255, 0.55) 45%,
       rgba(71, 173, 50, 0.025) 70%,
-      transparent 82%
+      transparent 83%
     );
-  }
-  .merch-display::after {
-    /* Merch Subtle Shared Grounding Shadow styles. */
-    content: "";
-    position: absolute;
-    z-index: -1;
-    right: 14%;
-    bottom: 0.2rem;
-    left: 14%;
-    height: 0.45rem;
-
-    border-radius: 50%;
-    background: rgba(25, 29, 25, 0.07);
-    filter: blur(14px);
-    pointer-events: none;
   }
   .merch-product {
     display: flex;
@@ -263,12 +247,12 @@
     height: auto;
 
     object-fit: contain;
-    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.045));
+    filter: drop-shadow(0 5px 9px rgba(0, 0, 0, 0.045));
   }
   .merch-shirt {
     grid-column: 1;
     width: 100%;
-    max-width: 155px;
+    max-width: 165px;
     justify-self: center;
     transform: rotate(-3deg);
   }
@@ -276,14 +260,14 @@
     /* Merch Hoodie Styles - central visual anchor. */
     grid-column: 2;
     width: 100%;
-    max-width: 325px;
+    max-width: 350px;
     justify-self: center;
   }
 
   .merch-mug {
     grid-column: 3;
     width: 100%;
-    max-width: 86px;
+    max-width: 90px;
     justify-self: center;
     transform: rotate(3deg);
   }
@@ -336,19 +320,19 @@
     }
     .merch-display {
       width: 100%;
-      max-width: 35rem;
-      min-height: 255px;
+      max-width: 36rem;
+      min-height: 265px;
       margin-inline: auto;
       gap: 0.5rem;
     }
     .merch-shirt {
-      max-width: 125px;
+      max-width: 130px;
     }
     .merch-hoodie {
-      max-width: 270px;
+      max-width: 280px;
     }
     .merch-mug {
-      max-width: 72px;
+      max-width: 75px;
     }
   }
 
