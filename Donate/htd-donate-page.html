@@ -1,4 +1,4 @@
-<!-- Filename: htd-donate-page.html. Designed by Kyle McColgan. Updated: 19 November 2026 -->
+<!-- Filename: htd-donate-page.html. Designed by Kyle McColgan. Updated: 6 December 2026 -->
 <section class="donation-page" aria-labelledby="donation-title">
   <div class="donation-container">
     <header class="donation-header">
@@ -56,7 +56,7 @@
     box-sizing: border-box;
 
     width: 100%;
-    padding: clamp(64px, 7vw, 92px) 20px clamp(60px, 6vw, 80px);
+    padding: clamp(60px, 6.5vw, 88px) 20px clamp(56px, 6vw, 76px);
     overflow: hidden;
 
     background: var(--donation-background);
@@ -77,8 +77,6 @@
 
   /* Donation Page Main Layout Container Styles. */
   .donation-container {
-    position: relative;
-
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -90,15 +88,15 @@
   /* Donation Header Content Styles. */
   .donation-header {
     width: min(100%, 680px);
-    margin-bottom: clamp(32px, 4vw, 44px);
+    margin-bottom: clamp(32px, 3.8vw, 42px);
     text-align: center;
   }
   .donation-eyebrow {
     display: inline-block;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 
     color: var(--donation-brand-dark);
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     font-weight: 750;
     line-height: 1.2;
     letter-spacing: 0.17em;
@@ -108,7 +106,7 @@
     margin: 0;
 
     color: var(--donation-text);
-    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    font-size: clamp(2.5rem, 5vw, 4.15rem);
     font-weight: 800;
     line-height: 1.04;
     letter-spacing: -0.055em;
@@ -117,26 +115,25 @@
 
   .donation-header p {
     width: min(100%, 560px);
-    margin: 22px auto 0;
+    margin: 20px auto 0;
     color: var(--donation-muted);
-    font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+    font-size: clamp(0.94rem, 1.25vw, 1.03rem);
     font-weight: 400;
-    line-height: 1.8;
+    line-height: 1.75;
     text-wrap: balance;
   }
 
   .donation-card {
-    position: relative;
     width: min(100%, 920px);
-    padding: 8px;
+    padding: 7px;
     overflow: hidden;
     border: 1px solid var(--donation-border);
-    border-radius: 24px;
+    border-radius: 23px;
     background: var(--donation-surface);
     box-shadow:
       0 2px 5px rgba(28, 43, 25, 0.025),
-      0 16px 42px rgba(28, 43, 25, 0.065),
-      0 42px 90px rgba(28, 43, 25, 0.045);
+      0 14px 38px rgba(28, 43, 25, 0.06),
+      0 36px 76px rgba(28, 43, 25, 0.035);
   }
 
   /* Donation Page Zeffy Frame Styles. */
@@ -166,14 +163,14 @@
     align-items: center;
 
     width: 100%;
-    margin-top: 24px;
+    margin-top: 22px;
     text-align: center;
   }
 
   .donation-note {
     margin: 0;
     color: var(--donation-muted);
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     font-weight: 500;
     line-height: 1.6;
   }
@@ -183,18 +180,22 @@
     justify-content: center;
     align-items: center;
     gap: 4px;
-    margin-top: 12px;
+
+    min-height: 36px;
+    margin-top: 8px;
+    padding: 5px 9px;
 
     color: var(--donation-muted);
     font-size: 0.78rem;
-    line-height: 1.6;
+    line-height: 1.5;
     text-decoration: none;
 
-    transition: color 180ms ease;
+    transition: color 180ms ease,
+                background-color 180ms ease;
   }
   .donation-alternative span {
     color: var(--donation-brand-dark);
-    font-weight: 650;
+    font-weight: 700;
 
     text-decoration: underline;
     text-decoration-color: transparent;
@@ -204,14 +205,14 @@
   }
   .donation-alternative:hover {
     color: var(--donation-text);
+    background: rgba(71, 173, 50, 0.06);
   }
   .donation-alternative:hover span {
     text-decoration-color: currentColor;
   }
   .donation-alternative:focus-visible {
     outline: 2px solid var(--donation-brand-dark);
-    outline-offset: 5px;
-    border-radius: 2px;
+    outline-offset: 3px;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -224,13 +225,13 @@
   /* Donation Page Media Query Styles. */
   @media (max-width: 700px) {
     .donation-page {
-      padding: 56px 16px 56px;
+      padding: 54px 16px 52px;
     }
     .donation-header {
       margin-bottom: 32px;
     }
     .donation-header h1 {
-      font-size: clamp(2.35rem, 7vw, 3.25rem);
+      font-size: clamp(2.35rem, 7vw, 3.2rem);
     }
     .donation-header p {
       margin-top: 18px;
