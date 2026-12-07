@@ -1,14 +1,11 @@
-<!-- Filename: htd-impact-banner.html. Designed by Kyle McColgan. Updated: 5 November 2026. -->
+<!-- Filename: htd-impact-banner.html. Designed by Kyle McColgan. Updated: 6 December 2026 -->
 <section class="impact-ribbon" aria-labelledby="impact-ribbon-title">
   <div class="impact-ribbon-inner">
     <header class="impact-ribbon-header">
-      <div class="impact-ribbon-heading">
+      <h2 id="impact-ribbon-title">
         <span class="impact-ribbon-dot" aria-hidden="true"></span>
-        <div>
-          <p class="impact-ribbon-eyebrow">Our impact</p>
-          <h2 id="impact-ribbon-title">By the numbers</h2>
-        </div>
-      </div>
+        By the numbers
+      </h2>
       <span class="impact-ribbon-context">
         United States <span aria-hidden="true">/</span> 2025
       </span>
@@ -70,17 +67,14 @@
   .impact-ribbon {
     --impact-green: #47ad32;
     --impact-green-bright: #65c94e;
-
     --impact-surface: #101511;
-    --impact-copy: rgba(255, 255, 255, 0.68);
+    --impact-copy: rgba(255, 255, 255, 0.7);
     --impact-line: rgba(255, 255, 255, 0.09);
 
-    position: relative;
-    isolation: isolate;
-    width: 100vw;
-    max-width: 100vw;
-    margin-inline: calc(50% - 50vw);
-    padding: 48px 24px 0;
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 32px 24px 0;
     overflow: hidden;
     box-sizing: border-box;
 
@@ -95,23 +89,24 @@
   .impact-ribbon *::after {
     box-sizing: border-box;
   }
-  .impact-ribbon-inner {
-    position: relative;
-    width: 100%;
-    max-width: 1440px;
-    margin-inline: auto;
-  }
   .impact-ribbon-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
-    margin-bottom: 36px;
+    gap: 20px;
+    margin: 0 0 26px;
   }
-  .impact-ribbon-heading {
+  .impact-ribbon-header h2 {
     display: flex;
     align-items: center;
-    gap: 13px;
+    gap: 12px;
+    margin: 0;
+    color: #ffffff;
+    font-family: "Merriweather", Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.4;
   }
   .impact-ribbon-dot {
     width: 8px;
@@ -119,31 +114,13 @@
     flex: 0 0 auto;
     border-radius: 50%;
     background: var(--impact-green-bright);
-    box-shadow: 0 0 12px rgba(101, 201, 78, 0.35);
-  }
-  .impact-ribbon-eyebrow {
-    margin: 0 0 4px;
-    color: var(--impact-green-bright);
-    font-size: 0.68rem;
-    font-weight: 800;
-    letter-spacing: 0.16em;
-    line-height: 1.4;
-    text-transform: uppercase;
-  }
-  .impact-ribbon-header h2 {
-    margin: 0;
-    color: #ffffff;
-    font-family: "Merriweather", Georgia, serif;
-    font-size: clamp(1.2rem, 2vw, 1.55rem);
-    font-weight: 400;
-    letter-spacing: -0.025em;
-    line-height: 1.3;
+    box-shadow: 0 0 12px rgba(101, 201, 78, 0.3);
   }
   .impact-ribbon-context {
-    color: rgba(255, 255, 255, 0.42);
-    font-size: 0.68rem;
+    color: rgba(255, 255, 255, 0.43);
+    font-size: 0.67rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.11em;
     text-transform: uppercase;
     white-space: nowrap;
   }
@@ -160,10 +137,10 @@
   .impact-item {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    gap: 15px;
+    align-items: flex-start;
+    gap: 16px;
     min-width: 0;
-    padding: 34px 30px 38px;
+    padding: 30px 24px 32px;
   }
   .impact-item + .impact-item {
     border-left: 1px solid var(--impact-line);
@@ -171,7 +148,7 @@
   .impact-item-number {
     display: block;
     color: var(--impact-green-bright);
-    font-size: clamp(2rem, 3vw, 2.8rem);
+    font-size: clamp(2.1rem, 3vw, 2.65rem);
     font-weight: 800;
     letter-spacing: -0.075em;
     line-height: 1.05;
@@ -183,7 +160,7 @@
     margin: 0;
     color: var(--impact-copy);
     font-family: "Merriweather", Georgia, serif;
-    font-size: 0.82rem;
+    font-size: 0.79rem;
     font-weight: 400;
     line-height: 1.8;
   }
@@ -193,9 +170,9 @@
     justify-content: center;
     flex-wrap: wrap;
     gap: 9px;
-    padding: 20px 12px 22px;
+    padding: 17px 12px 19px;
     color: rgba(255, 255, 255, 0.43);
-    font-size: 0.68rem;
+    font-size: 0.66rem;
     font-weight: 500;
     line-height: 1.7;
     text-align: center;
@@ -233,16 +210,13 @@
   /* Impact Ribbon Media Query Styles. */
   @media (max-width: 900px) {
     .impact-ribbon {
-      padding: 40px 24px 0;
-    }
-    .impact-ribbon-header {
-      margin-bottom: 28px;
+      padding: 30px 22px 0;
     }
     .impact-ribbon-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .impact-item {
-      padding: 28px 26px 32px;
+      padding: 26px 24px 28px;
     }
     .impact-item:nth-child(3) {
       border-left: 0;
@@ -252,55 +226,50 @@
       border-top: 1px solid var(--impact-line);
     }
     .impact-item-number {
-      font-size: clamp(2rem, 5vw, 2.6rem);
+      font-size: clamp(2rem, 4.5vw, 2.5rem);
     }
   }
   @media (max-width: 560px) {
     .impact-ribbon {
-      padding: 32px 20px 0;
+      padding: 26px 19px 0;
     }
     .impact-ribbon-header {
       align-items: flex-start;
       gap: 12px;
-      margin-bottom: 22px;
-    }
-    .impact-ribbon-heading {
-      gap: 10px;
-    }
-    .impact-ribbon-eyebrow {
-      font-size: 0.61rem;
+      margin-bottom: 21px;
     }
     .impact-ribbon-header h2 {
       font-size: 1.2rem;
+      gap: 10px;
     }
     .impact-ribbon-context {
-      padding-top: 3px;
-      font-size: 0.57rem;
-      letter-spacing: 0.06em;
+      padding-top: 4px;
+      font-size: 0.56rem;
+      letter-spacing: 0.05em;
     }
     .impact-ribbon-grid {
       grid-template-columns: 1fr;
     }
     .impact-item {
       gap: 10px;
-      padding: 24px 4px 25px;
+      padding: 22px 3px 23px;
     }
     .impact-item + .impact-item {
       border-top: 1px solid var(--impact-line);
       border-left: 0;
     }
     .impact-item-number {
-      font-size: 2.35rem;
+      font-size: 2.3rem;
     }
     .impact-item-copy {
       max-width: 340px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       line-height: 1.7;
     }
     .impact-ribbon-footer {
       gap: 6px;
-      padding: 17px 0 20px;
-      font-size: 0.62rem;
+      padding: 16px 0 18px;
+      font-size: 0.61rem;
     }
   }
 </style>
