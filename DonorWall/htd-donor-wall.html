@@ -1,4 +1,4 @@
-<!-- Filename: htd-donor-wall.html | Designed by Kyle McColgan | Updated: 13 December 2026 -->
+<!-- Filename: htd-donor-wall.html | Designed by Kyle McColgan | Updated: 21 December 2026 -->
 <section class="donor-wall" aria-labelledby="donor-wall-title">
   <header class="donor-wall-hero">
     <div class="donor-wall-container">
@@ -18,7 +18,7 @@
   </header>
   <div class="donor-wall-content">
     <div class="donor-wall-container">
-      <div class="donor-wall-section-heading">
+      <header class="donor-wall-section-heading">
         <h2>
           Made possible<br />
           by you.
@@ -30,17 +30,16 @@
             Destiny continue its work.
           </p>
         </div>
-      </div>
-      <div
+      </header>
+      <ul
         id="donorGrid"
         class="donor-grid"
-        role="list"
         aria-label="Recognized donors"
-      ></div>
-      <div class="donor-wall-closing">
+      ></ul>
+      <footer class="donor-wall-closing">
         <span aria-hidden="true"></span>
         <p>Thank you for believing in the mission.</p>
-      </div>
+      </footer>
     </div>
   </div>
 </section>
@@ -55,12 +54,12 @@
 
     --dw-paper: #f7f8f4; /* Matches the outer background page GoDaddy canvas color. */
     --dw-surface: #ffffff;
-    --dw-surface-hover: #f3f8f0;
+    --dw-surface-hover: #f2f7ef;
 
     --dw-ink: #19351b;
     --dw-muted: #657568;
-    --dw-border: rgba(25, 53, 27, 0.1);
-    --dw-border-hover: rgba(40, 125, 36, 0.32);
+    --dw-border: rgba(25, 53, 27, 0.11);
+    --dw-border-hover: rgba(40, 125, 36, 0.3);
 
     position: relative;
     isolation: isolate;
@@ -74,15 +73,15 @@
     box-sizing: border-box;
   }
   .donor-wall-container {
-    width: min(100%, 1040px);
+    width: min(100%, 1160px);
     margin-inline: auto;
   }
   .donor-wall-hero {
-    padding: clamp(4rem, 6.5vw, 5.5rem) 1.5rem clamp(3rem, 4.5vw, 3.75rem);
+    padding: clamp(4.25rem, 7vw, 5.75rem) 1.5rem clamp(3.25rem, 5vw, 4rem);
     background: radial-gradient(
       ellipse at 50% 45%,
-      rgba(71, 173, 50, 0.07),
-      rgba(71, 173, 50, 0.02) 48%,
+      rgba(71, 173, 50, 0.075),
+      rgba(71, 173, 50, 0.018) 48%,
       transparent 75%
     );
   }
@@ -122,6 +121,7 @@
   }
   .donor-wall-stat {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     gap: 0.65rem;
@@ -185,10 +185,12 @@
   .donor-grid {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 0.55rem;
+    gap: 0.65rem;
 
     width: 100%;
-    margin-top: 1.85rem;
+    margin: 1.85rem 0 0;
+    padding: 0;
+    list-style: none;
   }
   .donor-card {
     display: flex;
@@ -253,8 +255,14 @@
     }
   }
 
+  @media (max-width: 960px) {
+    .donor-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
   /* Donor Wall Tablet Media Query Styles. */
-  @media (max-width: 800px) {
+  @media (max-width: 680px) {
     .donor-wall-section-heading {
       gap: 1.75rem;
     }
@@ -269,7 +277,7 @@
   }
 
   /* Donor Wall Mobile Media Query Styles. */
-  @media (max-width: 600px) {
+  @media (max-width: 520px) {
     .donor-wall-hero {
       padding: 3.75rem 1.25rem 3rem;
     }
@@ -318,10 +326,6 @@
 
   /* Donor Wall Small Mobile Media Query Styles. */
   @media (max-width: 360px) {
-    .donor-wall-stat {
-      flex-direction: column;
-      gap: 0.45rem;
-    }
     .donor-grid {
       gap: 0.4rem;
     }
@@ -403,10 +407,9 @@
     const fragment = document.createDocumentFragment();
 
     donors.forEach((name) => {
-      const card = document.createElement("article");
+      const card = document.createElement("li");
 
       card.className = "donor-card";
-      card.setAttribute("role", "listitem");
       card.textContent = name;
 
       fragment.appendChild(card);
