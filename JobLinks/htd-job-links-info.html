@@ -1,4 +1,4 @@
-<!-- Filename: htd-job-links-info.html | Designed by Kyle McColgan | Updated: 13 December 2026 -->
+<!-- Filename: htd-job-links-info.html | Designed by Kyle McColgan | Updated: 22 December 2026 -->
 <section id="jobLinksSection" aria-labelledby="job-links-title">
   <div class="job-links-container">
     <header class="job-links-header">
@@ -12,7 +12,7 @@
     </header>
 
     <div class="job-links-content">
-      <article class="job-links-card job-links-challenge">
+      <article class="job-links-card">
         <span class="job-links-label">THE CHALLENGE</span>
         <h3>Addressing the skilled trades shortage</h3>
         <p>
@@ -35,7 +35,7 @@
         </p>
       </article>
 
-      <article class="job-links-card job-links-response">
+      <article class="job-links-card">
         <span class="job-links-label">HTD'S RESPONSE</span>
         <h3>Turning challenges into opportunities</h3>
         <p>
@@ -44,7 +44,7 @@
           <strong>Job Links</strong>.
         </p>
         <p>
-          Through partnerships with schools, employers, churches, organizations
+          Through partnerships with schools, employers, churches, organizations,
           and other entities, we will provide vocational training for the
           unhoused who live in the St. Louis area.
         </p>
@@ -61,15 +61,15 @@
       </article>
     </div>
 
-    <section class="job-links-goals" aria-labelledby="job-links-goal-title">
-      <div class="job-links-goals-header">
+    <section class="job-links-goals" aria-labelledby="job-links-goals-title">
+      <header class="job-links-goals-header">
         <span class="job-links-label">OUR MISSION IN ACTION</span>
         <h3 id="job-links-goals-title">Goals of the program</h3>
         <p>
           Creating meaningful pathways toward employment, financial stability,
           and stronger communities.
         </p>
-      </div>
+      </header>
       <ul class="job-links-goals-list">
         <li>
           <span class="job-links-goal-number">01</span>
@@ -112,7 +112,7 @@
     --job-background: #f4f7f2;
 
     width: 100%;
-    padding: clamp(64px, 8vw, 112px) 24px;
+    padding: clamp(64px, 7vw, 96px) 24px;
     box-sizing: border-box;
     background: var(--job-background);
     color: var(--job-text);
@@ -122,6 +122,7 @@
       BlinkMacSystemFont,
       "Segoe UI",
       sans-serif;
+    font-size: 16px;
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
   }
@@ -132,19 +133,19 @@
   }
   #jobLinksSection .job-links-container {
     width: 100%;
-    max-width: 1080px;
+    max-width: 1120px;
     margin: 0 auto;
   }
   #jobLinksSection .job-links-header {
-    max-width: 760px;
-    margin: 0 auto 52px;
+    max-width: 720px;
+    margin: 0 auto 48px;
     text-align: center;
   }
   #jobLinksSection .job-links-eyebrow {
     display: inline-block;
     margin-bottom: 18px;
     color: var(--job-green-dark);
-    font-size: 0.76rem;
+    font-size: 0.72rem;
     font-weight: 750;
     letter-spacing: 0.14em;
     line-height: 1.5;
@@ -153,17 +154,17 @@
   #jobLinksSection .job-links-header h2 {
     margin: 0;
     color: var(--job-text);
-    font-size: clamp(2.1rem, 4.5vw, 3.5rem);
+    font-size: clamp(2.25rem, 4.5vw, 3.5rem);
     font-weight: 750;
     letter-spacing: -0.055em;
     line-height: 1.12;
   }
   #jobLinksSection .job-links-intro {
-    max-width: 650px;
-    margin: 22px auto 0;
+    max-width: 640px;
+    margin: 20px auto 0;
     color: var(--job-muted);
-    font-size: clamp(1rem, 1.5vw, 1.125rem);
-    line-height: 1.85;
+    font-size: 1.05rem;
+    line-height: 1.8;
   }
   #jobLinksSection .job-links-content {
     display: grid;
@@ -173,16 +174,16 @@
   }
   #jobLinksSection .job-links-card {
     min-width: 0;
-    padding: clamp(26px, 4vw, 40px);
+    padding: clamp(28px, 3.5vw, 40px);
     background: var(--job-surface);
     border: 1px solid var(--job-border);
-    border-radius: 5px;
+    border-radius: 4px;
   }
   #jobLinksSection .job-links-label {
     display: block;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
     color: var(--job-green-dark);
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     font-weight: 750;
     letter-spacing: 0.13em;
     line-height: 1.5;
@@ -190,7 +191,7 @@
   #jobLinksSection .job-links-card h3 {
     margin: 0 0 20px;
     color: var(--job-text);
-    font-size: clamp(1.35rem, 2vw, 1.7rem);
+    font-size: clamp(1.4rem, 2vw, 1.7rem);
     font-weight: 700;
     letter-spacing: -0.035em;
     line-height: 1.3;
@@ -218,8 +219,9 @@
     display: block;
     margin-bottom: 6px;
     color: var(--job-green-dark);
-    font-size: 0.95rem;
+    font-size: 0.94rem;
     font-weight: 750;
+    line-height: 1.5;
   }
   #jobLinksSection .job-links-callout p {
     margin: 0;
@@ -230,19 +232,19 @@
 
   #jobLinksSection .job-links-goals {
     margin-top: 24px;
-    padding: clamp(30px, 5vw, 48px);
+    padding: clamp(30px, 4.5vw, 48px);
     background: var(--job-surface);
     border: 1px solid var(--job-border);
-    border-radius: 5px;
+    border-radius: 4px;
   }
   #jobLinksSection .job-links-goals-header {
     max-width: 620px;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
   }
   #jobLinksSection .job-links-goals-header h3 {
     margin: 0;
     color: var(--job-text);
-    font-size: clamp(1.65rem, 3vw, 2.15rem);
+    font-size: clamp(1.7rem, 3vw, 2.15rem);
     font-weight: 750;
     letter-spacing: -0.045em;
     line-height: 1.25;
@@ -256,7 +258,7 @@
   #jobLinksSection .job-links-goals-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0 36px;
+    column-gap: 36px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -266,7 +268,7 @@
     align-items: flex-start;
     gap: 16px;
     min-width: 0;
-    padding: 22px 0;
+    padding: 20px 0;
     border-top: 1px solid var(--job-border);
     color: var(--job-text);
     font-size: 0.95rem;
@@ -275,19 +277,9 @@
   #jobLinksSection .job-links-goal-number {
     flex: 0 0 auto;
     color: var(--job-green);
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     font-weight: 800;
     letter-spacing: 0.04em;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    #jobLinksSection *,
-    #jobLinksSection *::before,
-    #jobLinksSection *::after {
-      scroll-behavior: auto !important;
-      animation: none !important;
-      transition: none !important;
-    }
   }
 
   @media (max-width: 760px) {
@@ -310,7 +302,6 @@
 
     #jobLinksSection .job-links-goals-list {
       grid-template-columns: 1fr;
-      gap: 0;
     }
   }
   @media (max-width: 480px) {
