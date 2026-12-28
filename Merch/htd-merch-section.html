@@ -1,8 +1,7 @@
-<!-- Filename: htd-merch-section.html | Designed by Kyle McColgan | Updated: 21 December 2026 -->
+<!-- Filename: htd-merch-section.html | Designed by Kyle McColgan | Updated: 28 December 2026 -->
 <section class="merch-section" aria-labelledby="merch-title">
   <div class="merch-container">
     <div class="merch-copy">
-      <span class="merch-label">Official Bonfire Store</span>
       <h2 class="merch-heading" id="merch-title">Wear the Mission.</h2>
       <p class="merch-description">
         Every purchase supports Highway to Destiny outreach and life-changing
@@ -69,15 +68,14 @@
    GoDaddy outer background color is currently #f6f6f6.
    ========================================================= */
   .merch-section {
-    --merch-green: #47ad32;
-    --merch-green-dark: #287a20;
+    --merch-green: #287a20;
     --merch-green-hover: #20651b;
     --merch-ink: #191d19;
     --merch-muted: #626962;
     --merch-line: rgba(25, 29, 25, 0.12);
 
     box-sizing: border-box;
-    padding: clamp(3.5rem, 5.5vw, 5rem) clamp(1.25rem, 4vw, 3rem);
+    padding: clamp(3.75rem, 5.5vw, 5rem) clamp(1.25rem, 4vw, 3rem);
     background: #f6f6f6;
     color: var(--merch-ink);
     font-family: inherit;
@@ -89,7 +87,7 @@
   }
   .merch-container {
     display: grid;
-    grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
     align-items: center;
     gap: clamp(2.5rem, 5vw, 5rem);
 
@@ -101,27 +99,8 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.9rem;
+    gap: 1rem;
     min-width: 0;
-  }
-  .merch-label {
-    display: inline-flex;
-    align-items: center;
-    width: fit-content;
-    max-width: 100%;
-    padding: 0.4rem 0.7rem;
-
-    border: 1px solid rgba(71, 173, 50, 0.24);
-    border-radius: 999px;
-
-    background: #fff;
-    color: var(--merch-green-dark);
-
-    font-size: 0.67rem;
-    font-weight: 800;
-    line-height: 1.2;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
   }
   .merch-heading {
     max-width: 10ch;
@@ -130,8 +109,8 @@
     color: var(--merch-ink);
     font-size: clamp(3rem, 4.2vw, 3.85rem);
     font-weight: 800;
-    line-height: 0.96;
-    letter-spacing: -0.065em;
+    line-height: 0.98;
+    letter-spacing: -0.055em;
     text-wrap: balance;
   }
   .merch-description {
@@ -152,10 +131,10 @@
     min-height: 3.15rem;
     padding: 0.85rem 1.2rem;
 
-    border: 1px solid var(--merch-green-dark);
-    border-radius: 0.5rem;
+    border: 1px solid var(--merch-green);
+    border-radius: 0.45rem;
 
-    background: var(--merch-green-dark);
+    background: var(--merch-green);
     color: #fff;
     font-size: 0.9rem;
     font-weight: 750;
@@ -184,14 +163,14 @@
 
     width: 100%;
     max-width: 27rem;
-    margin-top: 0.05rem;
-    padding-top: 0.8rem;
+    margin-top: 0.1rem;
+    padding-top: 0.85rem;
     border-top: 1px solid var(--merch-line);
   }
   .merch-impact strong {
     flex: 0 0 auto;
-    color: var(--merch-green-dark);
-    font-size: 1.55rem;
+    color: var(--merch-green);
+    font-size: 1.65rem;
     font-weight: 850;
     line-height: 1;
     letter-spacing: -0.055em;
@@ -226,10 +205,10 @@
     pointer-events: none;
     background: radial-gradient(
       ellipse at center,
-      rgba(255, 255, 255, 0.9) 0%,
-      rgba(255, 255, 255, 0.55) 44%,
-      rgba(71, 173, 50, 0.025) 70%,
-      transparent 83%
+      rgba(255, 255, 255, 0.95) 0%,
+      rgba(255, 255, 255, 0.6) 45%,
+      rgba(71, 173, 50, 0.025) 72%,
+      transparent 85%
     );
   }
   .merch-product {
