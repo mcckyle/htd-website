@@ -1,42 +1,24 @@
-<!-- Filename: htd-donor-wall.html | Designed by Kyle McColgan | Updated: 21 December 2026 -->
+<!-- Filename: htd-donor-wall.html | Designed by Kyle McColgan | Updated: 28 December 2026 -->
 <section class="donor-wall" aria-labelledby="donor-wall-title">
-  <header class="donor-wall-hero">
-    <div class="donor-wall-container">
-      <div class="donor-wall-heading">
-        <span class="donor-wall-eyebrow">With Gratitude</span>
-        <h1 id="donor-wall-title" class="donor-wall-title">Donor Wall</h1>
-        <p class="donor-wall-subtitle">
-          Honoring the people whose generosity helps move our mission forward
-          and create lasting change throughout our community.
+  <div class="donor-wall-container">
+    <header class="donor-wall-header">
+      <div class="donor-wall-intro">
+        <h1 id="donor-wall-title">Donor Wall</h1>
+        <p>
+          Recognizing the generosity of those who help Highway to Destiny
+          make a lasting difference throughout our community.
         </p>
-        <div class="donor-wall-stat" aria-label="Donor recognition summary">
-          <strong id="donorCount">50</strong>
-          <span>Supporters recognized</span>
-        </div>
       </div>
-    </div>
-  </header>
-  <div class="donor-wall-content">
-    <div class="donor-wall-container">
-      <header class="donor-wall-section-heading">
-        <h2>
-          Made possible<br />
-          by you.
-        </h2>
-        <div class="donor-wall-section-detail">
-          <span aria-hidden="true"></span>
-          <p>
-            Every contribution strengthens our community and helps Highway to
-            Destiny continue its work.
-          </p>
-        </div>
-      </header>
-      <ul id="donorGrid" class="donor-grid" aria-label="Recognized donors"></ul>
-      <footer class="donor-wall-closing">
-        <span aria-hidden="true"></span>
-        <p>Thank you for believing in the mission.</p>
-      </footer>
-    </div>
+      <div class="donor-wall-stat" aria-label="Number of recognized supporters">
+        <strong id="donorCount">50</strong>
+        <span>Supporters<br />recognized</span>
+      </div>
+    </header>
+    <ul id="donorGrid" class="donor-grid" aria-label="Recognized donors"></ul>
+    <footer class="donor-wall-footer">
+      <span aria-hidden="true"></span>
+      <p>Every name represents a meaningful part of our mission.</p>
+    </footer>
   </div>
 </section>
 
@@ -45,20 +27,17 @@
    HIGHWAY TO DESTINY - DONOR WALL STYLES.
 ================================================== */
   .donor-wall {
+    --dw-paper: #f7f8f4; /* Matches the outer background page GoDaddy canvas color. */
+    --dw-surface: #ffffff;
+    --dw-surface-hover: #f3f7f0;
+
     --dw-brand: #47ad32;
     --dw-brand-dark: #287d24;
 
-    --dw-paper: #f7f8f4; /* Matches the outer background page GoDaddy canvas color. */
-    --dw-surface: #ffffff;
-    --dw-surface-hover: #f2f7ef;
-
     --dw-ink: #19351b;
     --dw-muted: #657568;
-    --dw-border: rgba(25, 53, 27, 0.11);
-    --dw-border-hover: rgba(40, 125, 36, 0.3);
-
-    position: relative;
-    isolation: isolate;
+    --dw-border: rgba(25, 53, 27, 0.09);
+    --dw-border-hover: rgba(40, 125, 36, 0.28);
 
     background: var(--dw-paper);
     color: var(--dw-ink);
@@ -69,114 +48,61 @@
     box-sizing: border-box;
   }
   .donor-wall-container {
-    width: min(100%, 1160px);
+    width: min(100%, 1120px);
     margin-inline: auto;
   }
-  .donor-wall-hero {
-    padding: clamp(4.25rem, 7vw, 5.75rem) 1.5rem clamp(3.25rem, 5vw, 4rem);
-    background: radial-gradient(
-      ellipse at 50% 45%,
-      rgba(71, 173, 50, 0.075),
-      rgba(71, 173, 50, 0.018) 48%,
-      transparent 75%
-    );
+  .donor-wall-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: clamp(4rem, 7vw, 6rem) 1.5rem 3rem;
+    border-bottom: 1px solid var(--dw-border);
   }
-  .donor-wall-heading {
-    width: min(100%, 660px);
-    margin-inline: auto;
-    text-align: center;
+  .donor-wall-intro {
+    max-width: 650px;
   }
-  .donor-wall-eyebrow {
-    display: block;
-    margin-bottom: 0.8rem;
-    color: var(--dw-brand-dark);
-    font-size: 0.68rem;
-    font-weight: 750;
-    letter-spacing: 0.19em;
-    line-height: 1.5;
-    text-transform: uppercase;
-  }
-  .donor-wall-title {
+  .donor-wall-intro h1 {
     margin: 0;
     color: var(--dw-ink);
     font-family: "Playfair Display", Georgia, serif;
-    font-size: clamp(3.1rem, 6vw, 4.75rem);
+    font-size: clamp(3.25rem, 6vw, 4.75rem);
     font-weight: 500;
-    line-height: 1.04;
+    line-height: 1.05;
     letter-spacing: -0.055em;
     text-wrap: balance;
   }
-  .donor-wall-subtitle {
-    max-width: 550px;
-    margin: 1.15rem auto 0;
+  .donor-wall-intro p {
+    max-width: 490px;
+    margin: 1.1rem 0 0;
 
     color: var(--dw-muted);
-    font-size: clamp(0.94rem, 1.15vw, 1.025rem);
-    line-height: 1.75;
-    text-wrap: balance;
+    font-size: clamp(0.95rem, 1.15vw, 1.025rem);
+    line-height: 1.8;
+    text-wrap: pretty;
   }
   .donor-wall-stat {
     display: flex;
-    flex-wrap: wrap;
+    flex-shrink: 0;
     align-items: center;
-    justify-content: center;
-    gap: 0.65rem;
-    margin-top: 1.5rem;
+    gap: 0.8rem;
+    padding-bottom: 0.35rem;
   }
   .donor-wall-stat strong {
     color: var(--dw-brand-dark);
-    font-size: 1.95rem;
+    font-size: 2.75rem;
     font-weight: 750;
-    letter-spacing: -0.06em;
+    letter-spacing: -0.065em;
     line-height: 1;
     font-variant-numeric: tabular-nums;
   }
   .donor-wall-stat span {
     color: var(--dw-muted);
-    font-size: 0.66rem;
+    font-size: 0.67rem;
     font-weight: 700;
-    letter-spacing: 0.11em;
-    line-height: 1.5;
+    letter-spacing: 0.1em;
+    line-height: 1.55;
     text-transform: uppercase;
-  }
-  .donor-wall-content {
-    padding: 0 clamp(1.25rem, 4vw, 2.5rem) clamp(4rem, 6vw, 5rem);
-  }
-  .donor-wall-section-heading {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
-    align-items: end;
-    gap: 2.5rem;
-    padding-top: 2rem;
-    border-top: 1px solid var(--dw-border);
-  }
-  .donor-wall-section-heading h2 {
-    margin: 0;
-    color: var(--dw-ink);
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: clamp(2.5rem, 4vw, 3.5rem);
-    font-weight: 500;
-    letter-spacing: -0.055em;
-    line-height: 1.04;
-    text-wrap: balance;
-  }
-  .donor-wall-section-detail {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    padding-bottom: 0.3rem;
-  }
-  .donor-wall-section-detail span {
-    flex: 0 0 2rem;
-    height: 2px;
-    background: var(--dw-brand);
-  }
-  .donor-wall-section-detail p {
-    max-width: 390px;
-    margin: 0;
-    color: var(--dw-muted);
-    font-size: 0.93rem;
-    line-height: 1.75;
   }
   .donor-grid {
     display: grid;
@@ -184,7 +110,7 @@
     gap: 0.65rem;
 
     width: 100%;
-    margin: 1.85rem 0 0;
+    margin: 2rem 0 0;
     padding: 0;
     list-style: none;
   }
@@ -194,8 +120,8 @@
     justify-content: center;
 
     min-width: 0;
-    min-height: 76px;
-    padding: 0.9rem 0.75rem;
+    min-height: 78px;
+    padding: 1rem 0.85rem;
 
     background: var(--dw-surface);
     color: var(--dw-ink);
@@ -206,34 +132,35 @@
     line-height: 1.5;
     text-align: center;
     overflow-wrap: anywhere;
+    hyphens: auto;
 
     transition:
       background-color 180ms ease,
       border-color 180ms ease,
       color 180ms ease;
   }
-  .donor-wall-closing {
+  .donor-wall-footer {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 1rem;
-    margin-top: clamp(3.5rem, 5vw, 4.5rem);
+    margin-top: 3.75rem;
+    padding-bottom: 4rem;
     text-align: center;
   }
-  .donor-wall-closing span {
+  .donor-wall-footer span {
     width: 2rem;
     height: 2px;
     background: var(--dw-brand);
   }
-  .donor-wall-closing p {
-    max-width: 600px;
+  .donor-wall-footer p {
     margin: 0;
-    color: var(--dw-ink);
+    color: var(--dw-muted);
     font-family: "Playfair Display", Georgia, serif;
-    font-size: clamp(1.25rem, 2vw, 1.55rem);
+    font-size: clamp(1.15rem, 1.8vw, 1.4rem);
     font-weight: 500;
     line-height: 1.5;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.02em;
     text-wrap: balance;
   }
 
@@ -251,7 +178,7 @@
     }
   }
 
-  @media (max-width: 960px) {
+  @media (max-width: 900px) {
     .donor-grid {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
@@ -259,12 +186,12 @@
 
   /* Donor Wall Tablet Media Query Styles. */
   @media (max-width: 680px) {
-    .donor-wall-section-heading {
-      gap: 1.75rem;
+    .donor-wall-header {
+      gap: 1.5rem;
     }
     .donor-grid {
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 0.6rem;
+      gap: 0.55rem;
     }
     .donor-card {
       min-height: 74px;
@@ -274,49 +201,41 @@
 
   /* Donor Wall Mobile Media Query Styles. */
   @media (max-width: 520px) {
-    .donor-wall-hero {
-      padding: 3.75rem 1.25rem 3rem;
+    .donor-wall-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+      padding: 3.5rem 1.15rem 2rem;
     }
-    .donor-wall-title {
-      font-size: clamp(2.9rem, 11vw, 4rem);
+    .donor-wall-intro h1 {
+      font-size: clamp(3rem, 11vw, 4rem);
     }
-    .donor-wall-subtitle {
-      margin-top: 1rem;
+    .donor-wall-intro p {
+      margin-top: 0.9rem;
       line-height: 1.7;
     }
     .donor-wall-stat {
-      margin-top: 1.35rem;
+      gap: 0.65rem;
+    }
+    .donor-wall-stat strong {
+      font-size: 2.35rem;
     }
     .donor-wall-content {
       padding-inline: 1rem;
-      padding-bottom: 3.75rem;
-    }
-    .donor-wall-section-heading {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 1.15rem;
-      padding-top: 1.75rem;
-    }
-    .donor-wall-section-heading h2 {
-      font-size: clamp(2.45rem, 9vw, 3.15rem);
-    }
-    .donor-wall-section-detail {
-      gap: 0.85rem;
-    }
-    .donor-wall-section-detail p {
-      font-size: 0.9rem;
     }
     .donor-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.5rem;
-      margin-top: 1.5rem;
+      margin-top: 1.35rem;
     }
     .donor-card {
       min-height: 72px;
       padding: 0.8rem 0.55rem;
       font-size: 0.84rem;
     }
-    .donor-wall-closing {
+    .donor-wall-footer {
       margin-top: 3rem;
+      padding: 0 1rem 3.5rem;
     }
   }
 
