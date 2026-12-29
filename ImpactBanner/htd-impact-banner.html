@@ -1,14 +1,11 @@
-<!-- Filename: htd-impact-banner.html. Designed by Kyle McColgan. Updated: 22 December 2026 -->
+<!-- Filename: htd-impact-banner.html. Designed by Kyle McColgan. Updated: 29 December 2026 -->
 <section class="impact-ribbon" aria-labelledby="impact-ribbon-title">
   <div class="impact-ribbon-inner">
     <header class="impact-ribbon-header">
-      <h2 id="impact-ribbon-title">
-        <span class="impact-ribbon-dot" aria-hidden="true"></span>
-        By the numbers
-      </h2>
-      <span class="impact-ribbon-context">
+      <h2 id="impact-ribbon-title">By the numbers</h2>
+      <p class="impact-ribbon-context">
         United States <span aria-hidden="true">/</span> 2025
-      </span>
+      </p>
     </header>
 
     <div class="impact-ribbon-grid">
@@ -89,6 +86,10 @@
   .impact-ribbon *::after {
     box-sizing: border-box;
   }
+  .impact-ribbon-inner {
+    width: 100%;
+    margin-inline: auto;
+  }
   .impact-ribbon-header {
     display: flex;
     align-items: center;
@@ -97,9 +98,6 @@
     margin-bottom: 25px;
   }
   .impact-ribbon-header h2 {
-    display: flex;
-    align-items: center;
-    gap: 12px;
     margin: 0;
     color: #ffffff;
     font-family: "Merriweather", Georgia, serif;
@@ -108,14 +106,8 @@
     letter-spacing: -0.025em;
     line-height: 1.4;
   }
-  .impact-ribbon-dot {
-    width: 7px;
-    height: 7px;
-    flex: 0 0 auto;
-    border-radius: 50%;
-    background: var(--impact-green-bright);
-  }
   .impact-ribbon-context {
+    margin: 0;
     color: var(--impact-muted);
     font-size: 0.65rem;
     font-weight: 700;
@@ -139,7 +131,7 @@
     align-items: flex-start;
     gap: 13px;
     min-width: 0;
-    padding: 29px 23px 31px;
+    padding: 30px 24px 32px;
   }
   .impact-item + .impact-item {
     border-left: 1px solid var(--impact-line);
@@ -177,7 +169,7 @@
     text-align: center;
   }
   .impact-ribbon-source-label {
-    color: rgba(255, 255, 255, 0.65);
+    color: rgba(255, 255, 255, 0.68);
     font-weight: 700;
   }
   .impact-ribbon-footer a {
@@ -194,6 +186,7 @@
   .impact-ribbon-footer a:focus-visible {
     outline: 2px solid var(--impact-green-bright);
     outline-offset: 4px;
+    border-radius: 2px;
   }
   .impact-source-separator {
     color: rgba(255, 255, 255, 0.25);
@@ -238,7 +231,6 @@
     }
     .impact-ribbon-header h2 {
       font-size: 1.15rem;
-      gap: 10px;
     }
     .impact-ribbon-context {
       padding-top: 4px;
