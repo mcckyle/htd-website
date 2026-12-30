@@ -1,4 +1,4 @@
-<!-- Filename: htd-donate-page.html. Designed by Kyle McColgan. Updated: 22 December 2026 -->
+<!-- Filename: htd-donate-page.html. Designed by Kyle McColgan. Updated: 29 December 2026 -->
 <section class="donation-page" aria-labelledby="donation-title">
   <div class="donation-container">
     <div class="donation-message">
@@ -67,7 +67,7 @@
 
     box-sizing: border-box;
     width: 100%;
-    padding: clamp(64px, 7vw, 100px) 24px;
+    padding: clamp(72px, 7vw, 100px) 24px clamp(76px, 7vw, 100px);
 
     background: var(--donation-background);
     color: var(--donation-text);
@@ -88,24 +88,25 @@
   /* Donation Page Main Layout Container Styles. */
   .donation-container {
     display: grid;
-    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
     align-items: center;
-    gap: clamp(40px, 6vw, 88px);
+    gap: clamp(48px, 7vw, 104px);
 
-    width: min(100%, 1200px);
+    width: min(100%, 1160px);
     margin-inline: auto;
   }
   .donation-message {
-    max-width: 410px;
+    width: 100%;
+    max-width: 440px;
   }
   .donation-message h1 {
     margin: 0;
 
     color: var(--donation-text);
-    font-size: clamp(2.8rem, 4.5vw, 4.5rem);
+    font-size: clamp(3rem, 4.5vw, 4.5rem);
     font-weight: 800;
-    line-height: 1.06;
-    letter-spacing: -0.055em;
+    line-height: 1.045;
+    letter-spacing: -0.06em;
     text-wrap: balance;
   }
   .donation-message h1 span {
@@ -113,12 +114,13 @@
   }
 
   .donation-message p {
-    max-width: 360px;
-    margin: 26px 0 0;
+    max-width: 370px;
+    margin: 24px 0 0;
     color: var(--donation-muted);
-    font-size: 1rem;
+    font-size: 0.98rem;
     font-weight: 400;
-    line-height: 1.85;
+    line-height: 1.8;
+    text-wrap: pretty;
   }
   .donation-content {
     width: 100%;
@@ -130,12 +132,11 @@
     padding: 6px;
     overflow: hidden;
     border: 1px solid var(--donation-border);
-    border-radius: 19px;
+    border-radius: 17px;
     background: var(--donation-surface);
     box-shadow:
-      0 2px 5px rgba(28, 43, 25, 0.025),
-      0 12px 32px rgba(28, 43, 25, 0.055),
-      0 30px 65px rgba(28, 43, 25, 0.035);
+      0 3px 8px rgba(28, 43, 25, 0.025),
+      0 16px 38px rgba(28, 43, 25, 0.055);
   }
 
   /* Donation Page Zeffy iframe Styles. */
@@ -144,7 +145,7 @@
     width: 100%;
     height: 800px;
     border: 0;
-    border-radius: 13px;
+    border-radius: 12px;
     background: #0e6600;
   }
 
@@ -152,8 +153,9 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 7px;
-    margin-top: 18px;
+    gap: 6px;
+    width: 100%;
+    margin-top: 17px;
     text-align: center;
   }
 
@@ -165,14 +167,16 @@
     line-height: 1.6;
   }
   .donation-alternative {
+    position: relative;
+    z-index: 1;
     display: inline-flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 4px;
+    gap: 5px;
 
-    min-height: 36px;
-    padding: 5px 9px;
+    min-height: 38px;
+    padding: 6px 10px;
     border-radius: 4px;
 
     color: var(--donation-muted);
@@ -180,6 +184,7 @@
     line-height: 1.5;
     text-decoration: none;
     cursor: pointer;
+    pointer-events: auto;
 
     transition:
       color 180ms ease,
@@ -194,6 +199,10 @@
     text-underline-offset: 3px;
 
     transition: text-decoration-color 180ms ease;
+  }
+  .donation-alternative svg {
+    flex: 0 0 auto;
+    color: var(--donation-brand-dark);
   }
   .donation-alternative:hover {
     color: var(--donation-text);
@@ -217,31 +226,35 @@
   /* Donation Page Media Query Styles. */
   @media (max-width: 900px) {
     .donation-page {
-      padding: 64px 20px;
+      padding: 64px 24px 72px;
     }
     .donation-container {
-      grid-template-columns: 1fr;
-      gap: 36px;
-      width: min(100%, 720px);
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: center;
+      gap: 38px;
+      width: min(100%, 680px);
     }
     .donation-message {
       max-width: 580px;
-      margin-inline: auto;
       text-align: center;
     }
     .donation-message h1 {
-      font-size: clamp(2.8rem, 6vw, 4rem);
+      font-size: clamp(3rem, 6vw, 4.25rem);
     }
     .donation-message p {
-      margin: 18px auto 0;
+      margin: 19px auto 0;
+    }
+    .donation-content {
+      width: 100%;
+      max-width: 620px;
     }
   }
   @media (max-width: 520px) {
     .donation-page {
-      padding: 48px 12px 44px;
+      padding: 48px 12px 52px;
     }
     .donation-container {
-      gap: 28px;
+      gap: 30px;
     }
     .donation-message h1 {
       font-size: clamp(2.5rem, 10vw, 3.3rem);
@@ -254,14 +267,20 @@
     }
     .donation-card {
       padding: 4px;
-      border-radius: 16px;
+      border-radius: 15px;
     }
     .donation-card iframe {
       height: 830px;
-      border-radius: 12px;
+      border-radius: 11px;
     }
     .donation-footer {
       margin-top: 15px;
+    }
+    .donation-note {
+      font-size: 0.8rem;
+    }
+    .donation-alternative {
+      font-size: 0.75rem;
     }
   }
 </style>
